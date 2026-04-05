@@ -1,0 +1,75 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.env/
+.envrc/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# MacOS
+# =========================
+.DS_Store
+
+# =========================
+# Data (IMPORTANT)
+# =========================
+data/
+*.zip
+*.tar
+*.gz
+
+# =========================
+# Models (large files)
+# =========================
+saved_models/
+*.pth
+*.pt
+*.h5
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Output files
+# =========================
+outputs/
+results/
+*.png
+*.jpg
+
+# =========================
+# Cache / temp
+# =========================
+.cache/
+tmp/
+
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+dataset/
+models/
+
+.vscode/
